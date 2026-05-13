@@ -1,0 +1,1 @@
+export { TrustedCommunities } from './TrustedCommunities';
