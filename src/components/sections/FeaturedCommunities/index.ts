@@ -1,0 +1,1 @@
+export { FeaturedCommunities } from './FeaturedCommunities';
